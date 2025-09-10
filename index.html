@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shruti Tekale — Software Developer</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">ST</div>
+        <div>
+          <div class="name">Shruti Tekale</div>
+          <div class="role">Software Developer — Full-Stack</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="intro">
+          <h1>Hi — I'm <span class="highlight">Shruti</span>. I build web apps and delightful user experiences.</h1>
+          <p class="lead">I specialize in creating accessible, responsive, and high-performance web applications using modern JavaScript, Java, and cloud services. Currently open for internships and freelance projects.</p>
+
+          <div class="cta">
+            <button class="btn" onclick="downloadResume()">Download Resume</button>
+            <a href="#projects" class="btn ghost">See Projects</a>
+          </div>
+
+          <div class="chips">
+            <strong>Selected work</strong>
+            <div class="chip">Book Website</div>
+            <div class="chip">GraceBag Website</div>
+            <div class="chip">Portfolio Website</div>
+          </div>
+        </div>
+
+        <aside class="profile-card">
+          <img src="image.jpg" alt="profile">
+          <h3>Shruti Tekale</h3>
+          <p>Full-Stack Developer — building web & mobile apps with performance and polish.</p>
+
+          <div class="socials">
+            <a class="chip" href="https://github.com/shrutitekale">GitHub</a>
+            <a class="chip" href="shrutitekale0001@gmail.com">Email</a>
+          </div>
+        </aside>
+      </section>
+
+      <!-- About -->
+      <section id="about">
+        <div class="card">
+          <h3>About Me</h3>
+          <p>I’m a software developer who loves turning ideas into products. I enjoy working across the stack — from pixel-perfect UI to reliable backend APIs and databases. I follow testing, clean code practices, and continuous learning.</p>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects">
+        <h3>Projects</h3>
+        <div class="grid">
+          <!-- Book Website -->
+          <article class="card">
+            <h4>Book Website</h4>
+            <p>An online platform for browsing, purchasing, and reviewing books with categories and search functionality.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </article>
+
+          <!-- GraceBag Website -->
+          <article class="card">
+            <h4>GraceBag Website</h4>
+            <p>A stylish e-commerce site for handbags and accessories, featuring product filtering, cart system, and responsive design.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills">
+        <h3>Skills</h3>
+        <div class="skills">
+          <div class="skill"><i class="fab fa-html5"></i> HTML</div>
+          <div class="skill"><i class="fab fa-css3-alt"></i> CSS (Flexbox & Grid)</div>
+          <div class="skill"><i class="fab fa-js"></i> JavaScript (ES6+)</div>
+          <div class="skill"><i class="fas fa-code"></i> C</div>
+          <div class="skill"><i class="fas fa-laptop-code"></i> C++</div>
+          <div class="skill"><i class="fab fa-java"></i> Java</div>
+          <div class="skill"><i class="fas fa-database"></i> SQL</div>
+          <div class="skill"><i class="fab fa-python"></i> Python</div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact">
+        <h3>Contact</h3>
+        <div class="card">
+          <form id="contactForm" onsubmit="return handleSubmit(event)">
+            <input id="name" type="text" placeholder="Your name" required>
+            <input id="email" type="email" placeholder="Your email" required>
+            <textarea id="message" placeholder="Message" required></textarea>
+            <div class="form-actions">
+              <button class="btn" type="submit">Send Message</button>
+              <div id="formMsg"></div>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer>
+        © <span id="year"></span> Shruti Tekale 
+      </footer>
+    </main>
+  </div>
+
+  <!-- JS -->
+  <script>
+    function downloadResume() {
+      window.open("resume.pdf", "_blank");
+    }
+
+    function handleSubmit(event) {
+      event.preventDefault();
+      document.getElementById("formMsg").innerText = "Thanks! Your message has been sent.";
+      return false;
+    }
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
